@@ -89,7 +89,9 @@ export const getProductsService = async (
     }
   }
 
-  productsQuery.sort({ createdAt: -1 });
+  productsQuery
+    .populate('brand', 'name slug logo') // подтягиваем имя, слаг и логотип бренда
+    .sort({ createdAt: -1 });
 
   const [totalCount, products] = await Promise.all([
     productsQuery.clone().countDocuments(),
