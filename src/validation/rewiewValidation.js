@@ -13,7 +13,7 @@ export const getReviewSchema = {
   [Segments.QUERY]: Joi.object({
     productId: Joi.string().custom(validateId).required(),
     page: Joi.number().integer().min(1).default(1),
-    limit: Joi.number().integer().min(2).default(2),
+    limit: Joi.number().integer().min(18).default(18),
     sortBy: Joi.string().valid('date', 'grade'),
     sortOrder: Joi.string().valid('asc', 'desc'),
   }),

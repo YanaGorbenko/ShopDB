@@ -22,7 +22,7 @@ export const getReviewsService = async (
   sortBy,
   sortOrder,
   page = 1,
-  limit = 2,
+  limit = 18,
 ) => {
   const skip = (page - 1) * limit;
   const reviewQuery = Review.find({ productId }).populate('userId', 'name');
