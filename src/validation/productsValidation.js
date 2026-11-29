@@ -4,7 +4,7 @@ import { validateId } from '../utils/validId.js';
 export const getProductsSchema = {
   [Segments.QUERY]: Joi.object({
     page: Joi.number().integer().min(1).default(1),
-    limit: Joi.number().integer().min(18).default(18),
+    limit: Joi.number().integer().min(1).default(18),
     category: Joi.string().valid(
       'T-shirts',
       'Shorts',
