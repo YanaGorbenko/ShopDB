@@ -42,7 +42,7 @@ export const getProducts = async (req, res) => {
     style,
     search,
     onSale === 'true' || onSale === true,
-    isNewProduct === 'true' || isNew === true,
+    isNewProduct === 'true' || isNewProduct === true,
     isTop === 'true' || isTop === true,
     gender,
   );
